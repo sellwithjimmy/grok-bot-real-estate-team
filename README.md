@@ -1,0 +1,61 @@
+# Grok Bot Real Estate Team
+
+A solo REALTOR in Myrtle Beach, South Carolina, running a full real estate operation with a team of Grok Bot agents.
+
+This repo is the public write-up of how the team is set up and what it has produced. The live page is at [sellwithjimmy.com/grok](https://sellwithjimmy.com/grok/).
+
+## Results
+
+| | 2025 (no AI) | 2026 (with Grok Bot) |
+| --- | --- | --- |
+| Sales | 3 | 20 |
+| Sales volume | — | $5.5 million |
+| Sales volume change | — | +1,072% |
+| Income change | — | +806% |
+
+Also in 2026:
+
+- 14 active listings
+- #15 of 291 agents in my office
+- #27 of 517 agents in my market
+
+The 2027 goal is 50 sales, then #1 in the market.
+
+## The team
+
+I'm not a developer. I built a team of seven Grok Bot agents that does what used to take a staff of about 10 people.
+
+1. **Max Sterling, VP of Growth** — Runs my numbers, builds my daily call lists, tracks projections, and puts together seller value pages.
+2. **Julie Ruiz, Client Acquisition** — Updates my CRM after every conversation, logs the contacts, and sets the follow-ups.
+3. **Ava Monroe, Client Experience** — Drafts my weekly seller updates and client emails, which I approve before anything goes out.
+4. **Claire Whitman, Listing Operations** — Preps my MLS listings, the paperwork, and showing setup.
+5. **Sophie Lane, Homebot** — Watches which homeowners are checking their home value.
+6. **Lily Hayes, RealScout** — Watches buyer and home-value alert engagement, so I know who is paying attention.
+7. **Coach Reyes, Chief of Performance** — Keeps my Ironman training and energy on track, so I can do the work.
+
+## Daily workflow
+
+**Morning brief.** Max sends a brief and a callback list. I know who to call and why before the day starts.
+
+**Call blocks.** I make the calls and have the conversations. After each one, Julie logs the contact and sets the follow-up.
+
+**During the day.** Claire preps listings and paperwork. Ava drafts seller updates and emails for me to approve. Sophie and Lily flag homeowners and buyers who are paying attention. If a seller needs a clear look at value, Max builds a page I can send.
+
+**Nightly cleanup.** The CRM is cleaned up at the end of the day, so tomorrow starts clear.
+
+They also built **The Clock**, a live scoreboard of daily contacts, appointments, listings, and deals.
+
+## The approval rule
+
+Nothing goes to a client until I approve it. Every email, every text, and every page is a draft until I hit send. The bots do the work around me, not instead of me.
+
+I still do the work only a real estate agent can do: the conversations, the advice, and the relationships. One agent can now run a full team's operation.
+
+## Links
+
+- Live page: [sellwithjimmy.com/grok](https://sellwithjimmy.com/grok/)
+- X: [@jimmyrecinos_](https://x.com/jimmyrecinos_)
+- Site: [sellwithjimmy.com](https://sellwithjimmy.com/)
+
+—
+Jimmy Recinos · Recinos Sales Team · Realty ONE Group Dockside · Myrtle Beach, SC
