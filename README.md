@@ -6,7 +6,11 @@ This repo is the public write-up of how the team is set up and what it has produ
 
 ## Proof of work
 
-These are real screens from my business, not mockups. Every client name, phone number and address is blurred. Some screens are snapshots from earlier this fall, so dates and counts run a little behind today.
+These are real screens from my business, not mockups. Every client name, phone number and address is blurred. The year view is from December 5, 2026. Some of the other screens are snapshots from earlier this fall, so those dates and counts run a little behind today.
+
+**The Clock, 2026 year view.** Real estate is a contact game. The more I use Grok Bot, the more I'm able to do the things that matter: talking to people. 4,106 contacts this year, and my two biggest months ever, 629 in October and 712 in November, came once the team was fully running.
+
+![The Clock, 2026 year view](screenshots/00-the-clock-year.jpg)
 
 **The Clock: my daily scoreboard.** Contacts, streak, weekly and monthly goals, and prospecting time, live as the day happens. The team built it.
 
