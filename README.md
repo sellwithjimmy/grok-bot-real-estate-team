@@ -6,7 +6,15 @@ This repo is the public write-up of how the team is set up and what it has produ
 
 ## Proof of work
 
-These are real screens from my business, not mockups. Every client name, phone number and address is blurred. The year view is from December 5, 2026. Some of the other screens are snapshots from earlier this fall, so those dates and counts run a little behind today.
+I stopped using tools and started leading a team. When they were just tools, I couldn't keep them straight. Giving the team a real-life appearance changed that. Names, faces, and jobs turned them from robots I had a hard time remembering into a live staff of professionals I can reference, remember, and work alongside. Not as tools. As actual team members.
+
+They're Grok Bot agents I gave names, faces, and roles, not people I hired. Coach Reyes, my off-work Chief of Performance, is not in the photo.
+
+![The Recinos Sales Team, labeled left to right](screenshots/recinos-sales-team.jpg)
+
+Left to right: 1. **Ava Monroe**, Client Experience. 2. **Julie Ruiz**, Client Acquisition. 3. **Max Sterling**, VP of Growth. 4. **Lily Hayes**, RealScout. 5. **Sophie Lane**, Homebot. 6. **Claire Whitman**, Listing Operations.
+
+Then the system itself. These are real screens from my business, not mockups. Every client name, phone number and address is blurred. The year view is from December 5, 2026. Some of the other screens are snapshots from earlier this fall, so those dates and counts run a little behind today.
 
 **The Clock, 2026 year view.** Real estate is a contact game. The more I use Grok Bot, the more I'm able to do the things that matter: talking to people. 4,106 contacts this year, and my two biggest months ever, 629 in October and 712 in November, came once the team was fully running.
 
