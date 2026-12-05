@@ -4,6 +4,42 @@ A solo REALTOR in Myrtle Beach, South Carolina, running a full real estate opera
 
 This repo is the public write-up of how the team is set up and what it has produced. The live page is at [sellwithjimmy.com/grok](https://sellwithjimmy.com/grok/).
 
+## Proof of work
+
+These are real screens from my business, not mockups. Every client name, phone number and address is blurred. Some screens are snapshots from earlier this fall, so dates and counts run a little behind today.
+
+**The Clock: my daily scoreboard.** Contacts, streak, weekly and monthly goals, and prospecting time, live as the day happens. The team built it.
+
+![The Clock: my daily scoreboard](screenshots/01-the-clock-today.jpg)
+
+**Max builds my daily call list.** A ranked list from my CRM every morning: who to call and why, top to bottom. Names and addresses blurred.
+
+![Max builds my daily call list](screenshots/02-the-clock-call-list.jpg)
+
+**Every active seller stays on a rotation.** Each client gets a due score so nobody goes quiet. I tap Talked, Left VM or Texted and the team logs it. Names blurred.
+
+![Every active seller stays on a rotation](screenshots/03-the-clock-active-clients.jpg)
+
+**Max builds a private home-value page.** A price range, real comps and days on market for a seller. I approve it before it goes out. Name and address blurred.
+
+![Max builds a private home-value page](screenshots/06-seller-value-page.jpg)
+
+**Branded home value report emails.** The request email and the finished report. Shown with sample numbers, not a real client.
+
+![Branded home value report emails](screenshots/07-home-value-emails.jpg)
+
+**Lily watches RealScout live.** Who opened a home-value email, who viewed a dashboard, who is looking at listings. Names blurred.
+
+![Lily watches RealScout live](screenshots/08-realscout-live-feed.jpg)
+
+**Max charts my contacts.** Contacts logged per day and the hours I prospect best. Real numbers only.
+
+![Max charts my contacts](screenshots/05-the-clock-charts.jpg)
+
+**My 2026 trophy case.** Every closing on file, pulled from my CRM. 20 closed so far in 2026 at this snapshot. Names and addresses blurred.
+
+![My 2026 trophy case](screenshots/04-the-clock-sold.jpg)
+
 ## Results
 
 | | 2025 (no AI) | 2026 (with Grok Bot) |
