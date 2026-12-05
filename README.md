@@ -99,9 +99,29 @@ Nothing goes to a client until I approve it. Every email, every text, and every 
 
 I still do the work only a real estate agent can do: the conversations, the advice, and the relationships. One agent can now run a full team's operation.
 
+## What I'd build next
+
+If I get early access, I already know what I would build first.
+
+- Take my contacts from about 600 a month toward 800 and more, so I can get to 40 or 50 deals in 2027.
+- Make The Clock even more of a game: live goals, streaks, and a scoreboard other agents on a team can actually play.
+- A shareable setup, so another agent can copy this team instead of starting from zero. The [playbooks](playbooks/) in this repo are the start of that.
+- Bots that can sit beside a partner agent's own book, with the same rule I use: nothing goes out until that agent approves it.
+- Faster home-value reports and seller pages, still with me on the send button.
+
+I also want to be a useful partner, not just a user. A few things would help me go faster:
+
+- A reliable way to send mail from my own brokerage domain. That still takes a workaround.
+- Connectors for the tools I live in every day — my MLS, my listing paperwork, and my dialer. Too much of that work still needs a signed-in browser.
+- More room for scheduled workflows. I hit a ceiling and had to choose what stayed on.
+- Voice and call-block support, so the team can sit with me while I actually talk to people.
+
+None of that is a deal breaker. It is where I would help test and build, if you let me in.
+
 ## Links
 
 - Live page: [sellwithjimmy.com/grok](https://sellwithjimmy.com/grok/)
+- Playbooks: [playbooks/](playbooks/) — shareable versions of the workflows above, so other agents can copy them
 - X: [@jimmyrecinos_](https://x.com/jimmyrecinos_)
 - Site: [sellwithjimmy.com](https://sellwithjimmy.com/)
 
